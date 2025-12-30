@@ -1,0 +1,29 @@
+.notification{
+    padding: 10px 25px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+.notification-success{
+    background-color: lightgreen;
+    color: green;
+    border-left: 10px solid green;
+}
+
+.notification-info{
+    background-color: lightblue;
+    color: blue;
+    border-left: 10px solid blue;
+}
+
+.notification-warning{
+     background-color: lemonchiffon;
+    color: darkblue;
+    border-left: 10px solid gold;
+}
+
+.notification-danger{
+     background-color: lightcoral;
+    color: red;
+    border-left: 10px solid red;
+}

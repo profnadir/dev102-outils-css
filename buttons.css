@@ -1,0 +1,22 @@
+.btn{
+    padding: 10px 20px;
+    border:1px solid white;
+    color: white;
+
+}
+
+.btn-info{
+    background-color: lightblue;
+}
+
+.btn-success{
+    background-color: lightgreen;
+}
+
+.btn-warning{
+    background-color: lightsalmon;
+}
+
+.btn-danger{
+    background-color: lightcoral;
+}
